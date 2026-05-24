@@ -1,0 +1,78 @@
+# =========================
+# OS / SYSTEM FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# EDITOR / IDE
+# =========================
+.vscode/
+.idea/
+*.code-workspace
+
+# =========================
+# PLATFORMIO
+# =========================
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# =========================
+# ARDUINO BUILD FILES
+# =========================
+build/
+*.bin
+*.elf
+*.map
+*.hex
+
+# =========================
+# LOGS
+# =========================
+*.log
+
+# =========================
+# ENV / SECRETS
+# =========================
+.env
+.env.*
+secrets.h
+config.h
+wifi_config.h
+mqtt_config.h
+
+# =========================
+# DATABASE / STORAGE
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# NODE.JS (Dashboard / Node-RED)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# MQTT / BROKER FILES
+# =========================
+mosquitto.db
+mosquitto.log
+
+# =========================
+# TEMP FILES
+# =========================
+*.tmp
+*.bak
+*.swp
+
+# =========================
+# DOCUMENT FILES (optional)
+# =========================
+*.docx
+*.pptx
+*.xlsx
